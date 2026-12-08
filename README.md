@@ -6,7 +6,7 @@ Software engineer (AI/ML) and MEng Software Engineering (Co-op) student at [Onta
 - **LinkedIn:** https://www.linkedin.com/in/niloykk/
 - **Google Scholar:** https://scholar.google.com/citations?user=yoxhTq8AAAAJ
 
-Open to a 4- or 8-month co-op starting Winter, Summer or Fall 2027 (on-site, hybrid or remote).
+Available for a 4-month or 8-month co-op starting Winter, Summer or Fall 2027 (on-site, hybrid or remote). Eligible to work in Canada on a co-op work permit.
 
 ## About this repo
 
