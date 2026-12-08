@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 60 74" role="img" aria-label="Ontario Tech University">
+  <title>Ontario Tech University</title>
+  <g fill="none" stroke-linecap="square" stroke-linejoin="round">
+    <path d="M3.96,22.91c40.59,1.41,38.19,40.66,37.04,41.96" stroke="#0077ca" stroke-width="8"/>
+    <path d="M33.91,3.81H3.96v39.5c0,32.73,49.34,32.73,49.34,0v-20.18" stroke="#003c71" stroke-width="7.5"/>
+    <path d="M41.82,3.81H53.3V15.43" stroke="#e75d2a" stroke-width="7.5"/>
+  </g>
+</svg>
