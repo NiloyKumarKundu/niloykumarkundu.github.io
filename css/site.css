@@ -150,7 +150,7 @@ section { padding: 56px 0 8px; }
   color: var(--text-muted); margin: 36px 0 16px;
 }
 
-.prose p { margin: 0 0 14px; max-width: 760px; }
+.prose p { margin: 0 0 14px; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 #about .subsection-title { margin-top: 28px; }
 
 .focus-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
@@ -336,6 +336,7 @@ footer { padding: 32px 0 48px; font-size: 14px; color: var(--text-muted); text-a
   .hero h1 { font-size: 32px; }
   .meta-row { font-size: 14px; }
   .focus-grid { grid-template-columns: 1fr; }
+  .prose p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
   .hero .role { font-size: 18px; }
   .entry { grid-template-columns: 1fr; gap: 10px; }
   .entry-logo { width: 44px; height: 44px; }
