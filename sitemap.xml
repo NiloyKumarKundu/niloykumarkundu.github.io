@@ -3,13 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://niloykumarkundu.github.io/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://niloykumarkundu.github.io/images/profile/niloy.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://niloykumarkundu.github.io/Niloy_Kumar_Kundu_Resume.pdf</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>
