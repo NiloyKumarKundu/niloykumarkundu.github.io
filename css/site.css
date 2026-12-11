@@ -150,7 +150,7 @@ section { padding: 56px 0 8px; }
   color: var(--text-muted); margin: 36px 0 16px;
 }
 
-.prose p { margin: 0 0 14px; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.prose p { margin: 0 0 14px; max-width: none; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 #about .subsection-title { margin-top: 28px; }
 
 .focus-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
@@ -161,18 +161,10 @@ section { padding: 56px 0 8px; }
 .focus h4 { font-size: 16px; margin-bottom: 4px; }
 .focus p { margin: 0; font-size: 14px; color: var(--text-muted); line-height: 1.5; }
 
-.facts {
-  margin: 0; display: grid; grid-template-columns: repeat(3, 1fr);
-  border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface);
-}
-.facts > div { padding: 16px 18px; }
-.facts > div + div { border-left: 1px solid var(--border); }
-.facts dt {
-  font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
-  color: var(--accent); margin-bottom: 6px;
-}
-.facts dd { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.45; }
-.facts .facts-sub { margin-top: 4px; font-size: 14px; font-weight: 400; color: var(--text-muted); }
+.facts { margin: 0; display: grid; grid-template-columns: 210px 1fr; border-bottom: 1px solid var(--border); }
+.facts dt, .facts dd { padding: 12px 0; border-top: 1px solid var(--border); }
+.facts dt { font-weight: 600; font-size: 15px; padding-right: 20px; }
+.facts dd { margin: 0; color: var(--text-muted); }
 
 /* ---------- Skills ---------- */
 
@@ -315,7 +307,8 @@ footer { padding: 32px 0 48px; font-size: 14px; color: var(--text-muted); text-a
   .meta-row { grid-template-columns: 1fr; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .facts { grid-template-columns: 1fr; }
-  .facts > div + div { border-left: 0; border-top: 1px solid var(--border); }
+  .facts dt { padding-bottom: 2px; }
+  .facts dd { padding-top: 0; border-top: 0; }
   .cards { grid-template-columns: 1fr; }
   .rec { grid-template-columns: 1fr; gap: 14px; padding: 18px; }
   .rec blockquote { padding-left: 0; border-left: 0; }
